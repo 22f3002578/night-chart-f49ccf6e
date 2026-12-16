@@ -1,0 +1,4 @@
+1. Opened the chart page, saved its HTML.
+2. Each point's tooltip is an embedded base64 PNG showing the exact value in digits.
+3. Decoded the 12 PNGs with python (re + base64) and read the digits by eye; cross-checked against bar heights (bucket*5k).
+4. Wrote report.json {"assignment":..., "values":{D01..D12}}.
